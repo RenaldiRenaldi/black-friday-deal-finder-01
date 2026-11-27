@@ -1,8 +1,8 @@
 # Cutline
 
-[![Competition](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/c/black-friday-deal-finder-01)
-[![Rank](https://make.fun/badge/black-friday-deal-finder-01/RenaldiRenaldi/black-friday-deal-finder-01/rank.svg)](https://make.fun/c/black-friday-deal-finder-01)
-[![Reward](https://make.fun/badge/black-friday-deal-finder-01/RenaldiRenaldi/black-friday-deal-finder-01/reward.svg)](https://make.fun/c/black-friday-deal-finder-01)
+[![Competition](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![Rank](https://make.fun/badge/black-friday-deal-finder-01/RenaldiRenaldi/black-friday-deal-finder-01/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![Reward](https://make.fun/badge/black-friday-deal-finder-01/RenaldiRenaldi/black-friday-deal-finder-01/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 
 Black Friday, without the noise. An original static deal finder for make.fun's **black-friday-deal-finder-01** competition, November 27–29, 2026.
 
