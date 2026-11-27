@@ -1,0 +1,6 @@
+[
+  { "file": "1-cover.jpg", "path": "#/", "viewport": { "width": 1280, "height": 800 }, "view": "Best deal first, all stores and categories" },
+  { "file": "2-detail.jpg", "path": "#/deal/beats-studio-pro", "viewport": { "width": 1280, "height": 800 }, "view": "Beats price receipt and cross-store comparison" },
+  { "file": "3-filtered.jpg", "path": "#/?category=Audio&minimum=40", "viewport": { "width": 1280, "height": 800 }, "view": "Audio category with minimum 40 percent discount; four matching products", "expectedResults": 4 },
+  { "file": "4-phone.jpg", "path": "#/", "viewport": { "width": 390, "height": 844 }, "view": "Phone deal board" }
+]
